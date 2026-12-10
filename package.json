@@ -47,7 +47,7 @@
     "@ricky0123/vad-web": "0.0.31",
     "express": "5.1.0",
     "onnxruntime-web": "1.22.0",
-    "ws": "8.22.0",
+    "ws": "8.23.0",
     "zod": "3.25.76"
   },
   "devDependencies": {
